@@ -4,12 +4,12 @@ A responsive Weather App built using **HTML, CSS, and JavaScript** that provides
 
 ## 🚀 Features
 
-- Search weather by city
-- Real-time temperature
-- Weather condition
-- Humidity, Wind Speed & Pressure
-- Sunrise & Sunset
-- Responsive UI
+- 🔍 Search weather by city
+- 🌡️ Real-time temperature
+- ☁️ Weather condition
+- 💧 Humidity, Wind Speed & Pressure
+- 🌅 Sunrise & Sunset
+- 📱 Responsive UI
 
 ## 🛠️ Tech Stack
 
@@ -21,7 +21,7 @@ A responsive Weather App built using **HTML, CSS, and JavaScript** that provides
 ## 📂 Project Structure
 
 ```
-Weather-App/
+Weather-App-2.0/
 │── index.html
 │── style.css
 │── script.js
@@ -29,7 +29,7 @@ Weather-App/
 
 ## 🔗 Live Demo
 
-https://theravi777.github.io/Weather-App/
+🌐 **https://theravi777.github.io/Weather-App-2.0/**
 
 ## 👨‍💻 Author
 
