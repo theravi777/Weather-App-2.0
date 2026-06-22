@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Taza Tareen Mausam</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="stars"></div>
+<div class="orb orb1"></div>
+<div class="orb orb2"></div>
+<div class="orb orb3"></div>
+
+<div class="page">
+  <header class="header">
+    <div class="header-eyebrow">Live Weather · ताज़ा मौसम</div>
+    <h1 class="header-title">Taza Tareen Mausam</h1>
+    <p class="header-sub">Real-time weather · दुनिया भर से</p>
+  </header>
+
+  <div class="search-card">
+    <div class="search-row">
+      <input
+        type="text"
+        class="search-input"
+        id="cityInput"
+        placeholder="Enter city name… e.g. Patna, Delhi, Mumbai"
+        autocomplete="off"
+      />
+      <button class="search-btn" id="searchBtn" onclick="fetchWeather()">
+        <span>🔍</span>
+        <span class="btn-label">Search</span>
+      </button>
+    </div>
+    <div class="error-msg" id="errorMsg"></div>
+  </div>
+
+  <div class="loader" id="loader">
+    <div class="spinner"></div>
+    <div class="loader-text">Fetching weather… मौसम खोजा जा रहा है</div>
+  </div>
+
+  <div class="weather-card" id="weatherCard">
+    <div class="city-row">
+      <div>
+        <div class="city-name" id="cityName">—</div>
+        <div class="city-country" id="cityCountry">—</div>
+      </div>
+      <div class="local-time" id="localTime">—</div>
+    </div>
+
+    <div class="temp-section">
+      <div class="weather-icon-big" id="weatherIcon">☁️</div>
+      <div class="temp-display">
+        <div>
+          <span class="temp-value" id="tempValue">—</span>
+          <span class="temp-unit">°C</span>
+        </div>
+        <div class="weather-desc" id="weatherDesc">—</div>
+        <div class="temp-feels" id="feelsLike">Feels like: —°C</div>
+      </div>
+    </div>
+
+    <div class="stats-divider"></div>
+
+    <div class="stats-grid">
+      <div class="stat-item">
+        <div class="stat-icon">💧</div>
+        <div class="stat-label">Humidity · नमी</div>
+        <div class="stat-value" id="humidity">—</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-icon">🌬️</div>
+        <div class="stat-label">Wind · हवा</div>
+        <div class="stat-value" id="windSpeed">—</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-icon">👁️</div>
+        <div class="stat-label">Visibility · दृश्यता</div>
+        <div class="stat-value" id="visibility">—</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-icon">🌡️</div>
+        <div class="stat-label">Min · न्यूनतम</div>
+        <div class="stat-value" id="tempMin">—</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-icon">🌡️</div>
+        <div class="stat-label">Max · अधिकतम</div>
+        <div class="stat-value" id="tempMax">—</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-icon">📊</div>
+        <div class="stat-label">Pressure · दबाव</div>
+        <div class="stat-value" id="pressure">—</div>
+      </div>
+    </div>
+
+    <div class="sun-bar">
+      <div class="sun-item">
+        <div class="stat-icon">🌅</div>
+        <div class="sun-label">Sunrise · सूर्योदय</div>
+        <div class="sun-time" id="sunrise">—</div>
+      </div>
+      <div class="sun-sep">·····</div>
+      <div class="sun-item">
+        <div class="stat-icon">🌇</div>
+        <div class="sun-label">Sunset · सूर्यास्त</div>
+        <div class="sun-time" id="sunset">—</div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    Taza Tareen Mausam · Powered by OpenWeatherMap
+  </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
